@@ -1,0 +1,559 @@
+# Pages CMS configuration — defines the editing forms at https://app.pagescms.org
+# Each entry below is one item in the editor's sidebar.
+# (Generated without YAML anchors so every section is spelled out explicitly.)
+
+media:
+- name: images
+  label: Images
+  input: images
+  output: /images
+  categories:
+  - image
+- name: pdfs
+  label: PDF files
+  input: pdfs
+  output: /pdfs
+  categories:
+  - document
+content:
+- name: general
+  label: Profile, About & Contact
+  type: file
+  path: _data/site.yml
+  fields:
+  - name: page_title
+    label: Browser tab title
+    type: string
+  - name: name_first
+    label: First name
+    type: string
+  - name: name_last
+    label: Last name
+    type: string
+  - name: photo
+    label: Profile photo
+    type: image
+    options:
+      media: images
+  - name: hero_tag
+    label: Line above the name (institution)
+    type: string
+  - name: hero_description
+    label: Short description under the name
+    type: text
+  - name: hero_department
+    label: Department line
+    type: string
+  - name: social
+    label: Links in the top menu
+    type: object
+    fields:
+    - name: twitter
+      label: X / Twitter URL
+      type: string
+    - name: linkedin
+      label: LinkedIn URL
+      type: string
+    - name: researchgate
+      label: ResearchGate URL
+      type: string
+  - name: about_title
+    label: About — section heading
+    type: string
+  - name: bio
+    label: About — biography
+    type: rich-text
+    options:
+      media: false
+  - name: profile
+    label: About — Academic Profile rows
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.label}: {fields.value}'
+    fields:
+    - name: label
+      label: Label (e.g. Position)
+      type: string
+    - name: value
+      label: Text
+      type: string
+    - name: url
+      label: Link (optional)
+      type: string
+  - name: research_title
+    label: Research — section heading
+    type: string
+  - name: publications_title
+    label: Publications — section heading
+    type: string
+  - name: publications_footer_url
+    label: Publications — 'Full list on ResearchGate' link
+    type: string
+  - name: media_title
+    label: Media — section heading
+    type: string
+  - name: cv_title
+    label: CV — section heading
+    type: string
+  - name: contact_title
+    label: Contact — section heading
+    type: string
+  - name: contact_intro
+    label: Contact — intro text
+    type: text
+  - name: contact_links
+    label: Contact — links
+    description: 'Email links start with mailto: (e.g. mailto:name@bgu.ac.il)'
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.label}'
+    fields:
+    - name: label
+      label: Label (e.g. Email)
+      type: string
+    - name: text
+      label: Text shown
+      type: string
+    - name: url
+      label: Link
+      type: string
+- name: research
+  label: Research areas
+  type: file
+  path: _data/research.yml
+  list: true
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: text
+    label: Description
+    type: text
+- name: publications
+  label: Publications
+  type: group
+  items:
+  - name: pub_peer_reviewed
+    label: Peer-Reviewed Articles
+    type: file
+    path: _data/publications/peer_reviewed.yml
+    fields:
+    - name: label
+      label: Category heading on the site
+      type: string
+    - name: items
+      label: Publications (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link to the article
+        type: string
+      - name: date
+        label: Date (e.g. March 2025)
+        type: string
+      - name: venue
+        label: Journal / publisher
+        type: string
+      - name: authors
+        label: Co-authors line (optional)
+        type: string
+      - name: pdf
+        label: PDF file (optional)
+        type: file
+        options:
+          media: pdfs
+      - name: image
+        label: Cover image
+        type: image
+        options:
+          media: images
+  - name: pub_working_papers
+    label: Working Papers & Policy Reports
+    type: file
+    path: _data/publications/working_papers.yml
+    fields:
+    - name: label
+      label: Category heading on the site
+      type: string
+    - name: items
+      label: Publications (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link to the article
+        type: string
+      - name: date
+        label: Date (e.g. March 2025)
+        type: string
+      - name: venue
+        label: Journal / publisher
+        type: string
+      - name: authors
+        label: Co-authors line (optional)
+        type: string
+      - name: pdf
+        label: PDF file (optional)
+        type: file
+        options:
+          media: pdfs
+      - name: image
+        label: Cover image
+        type: image
+        options:
+          media: images
+  - name: pub_book_contributions
+    label: Book Contributions
+    type: file
+    path: _data/publications/book_contributions.yml
+    fields:
+    - name: label
+      label: Category heading on the site
+      type: string
+    - name: items
+      label: Publications (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link to the article
+        type: string
+      - name: date
+        label: Date (e.g. March 2025)
+        type: string
+      - name: venue
+        label: Journal / publisher
+        type: string
+      - name: authors
+        label: Co-authors line (optional)
+        type: string
+      - name: pdf
+        label: PDF file (optional)
+        type: file
+        options:
+          media: pdfs
+      - name: image
+        label: Cover image
+        type: image
+        options:
+          media: images
+  - name: pub_edited_volumes
+    label: Edited Volumes & Special Issues
+    type: file
+    path: _data/publications/edited_volumes.yml
+    fields:
+    - name: label
+      label: Category heading on the site
+      type: string
+    - name: items
+      label: Publications (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link to the article
+        type: string
+      - name: date
+        label: Date (e.g. March 2025)
+        type: string
+      - name: venue
+        label: Journal / publisher
+        type: string
+      - name: authors
+        label: Co-authors line (optional)
+        type: string
+      - name: pdf
+        label: PDF file (optional)
+        type: file
+        options:
+          media: pdfs
+      - name: image
+        label: Cover image
+        type: image
+        options:
+          media: images
+  - name: pub_essays
+    label: Additional Publications & Essays
+    type: file
+    path: _data/publications/essays.yml
+    fields:
+    - name: label
+      label: Category heading on the site
+      type: string
+    - name: items
+      label: Publications (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link to the article
+        type: string
+      - name: date
+        label: Date (e.g. March 2025)
+        type: string
+      - name: venue
+        label: Journal / publisher
+        type: string
+      - name: authors
+        label: Co-authors line (optional)
+        type: string
+      - name: pdf
+        label: PDF file (optional)
+        type: file
+        options:
+          media: pdfs
+      - name: image
+        label: Cover image
+        type: image
+        options:
+          media: images
+- name: media
+  label: Media
+  type: group
+  items:
+  - name: media_talks
+    label: Talks & Lectures
+    type: file
+    path: _data/media/talks.yml
+    fields:
+    - name: label
+      label: Tab name on the site
+      type: string
+    - name: items
+      label: Items (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: date
+        label: Date (DD.MM.YYYY)
+        type: string
+      - name: source
+        label: Source / outlet (e.g. Haaretz, Kan 11)
+        type: string
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link (YouTube, article, podcast…)
+        type: string
+      - name: image
+        label: Thumbnail image (optional)
+        type: image
+        options:
+          media: images
+  - name: media_press
+    label: Press & Op-Eds
+    type: file
+    path: _data/media/press.yml
+    fields:
+    - name: label
+      label: Tab name on the site
+      type: string
+    - name: items
+      label: Items (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: date
+        label: Date (DD.MM.YYYY)
+        type: string
+      - name: source
+        label: Source / outlet (e.g. Haaretz, Kan 11)
+        type: string
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link (YouTube, article, podcast…)
+        type: string
+      - name: image
+        label: Thumbnail image (optional)
+        type: image
+        options:
+          media: images
+  - name: media_podcasts
+    label: Podcasts
+    type: file
+    path: _data/media/podcasts.yml
+    fields:
+    - name: label
+      label: Tab name on the site
+      type: string
+    - name: items
+      label: Items (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: date
+        label: Date (DD.MM.YYYY)
+        type: string
+      - name: source
+        label: Source / outlet (e.g. Haaretz, Kan 11)
+        type: string
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link (YouTube, article, podcast…)
+        type: string
+      - name: image
+        label: Thumbnail image (optional)
+        type: image
+        options:
+          media: images
+  - name: media_docs
+    label: Documentaries
+    type: file
+    path: _data/media/docs.yml
+    fields:
+    - name: label
+      label: Tab name on the site
+      type: string
+    - name: items
+      label: Items (top of the list = shown first)
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.date} — {fields.title}'
+      fields:
+      - name: date
+        label: Date (DD.MM.YYYY)
+        type: string
+      - name: source
+        label: Source / outlet (e.g. Haaretz, Kan 11)
+        type: string
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: url
+        label: Link (YouTube, article, podcast…)
+        type: string
+      - name: image
+        label: Thumbnail image (optional)
+        type: image
+        options:
+          media: images
+- name: cv
+  label: CV
+  type: file
+  path: _data/cv.yml
+  fields:
+  - name: pdf
+    label: Full CV — PDF file
+    description: Upload the updated CV here. The download button on the site will use it.
+    type: file
+    options:
+      media: pdfs
+  - name: pdf_button
+    label: Download button text
+    type: string
+  - name: left
+    label: Left column sections
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title}'
+    fields:
+    - name: title
+      label: Section title
+      type: string
+    - name: items
+      label: Rows
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.years} — {fields.title}'
+      fields:
+      - name: years
+        label: Year(s)
+        type: string
+      - name: title
+        label: Title
+        type: string
+      - name: subtitle
+        label: Second line (optional)
+        type: string
+  - name: right
+    label: Right column sections
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title}'
+    fields:
+    - name: title
+      label: Section title
+      type: string
+    - name: items
+      label: Rows
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.years} — {fields.title}'
+      fields:
+      - name: years
+        label: Year(s)
+        type: string
+      - name: title
+        label: Title
+        type: string
+      - name: subtitle
+        label: Second line (optional)
+        type: string

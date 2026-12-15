@@ -1,0 +1,12 @@
+label: Documentaries
+items:
+- date: 30.04.2026
+  source: עוגן לעתיד | זה באוויר
+  title: אין דמוקרטיה בלי שוויון | פרק 3 - מעידן נתניהו לשינוי | זה באוויר מבית "עוגן לעתיד"
+  url: https://www.youtube.com/watch?v=uC5BV0sJ6D0
+  image: /images/media-docs-1.jpg
+- date: 16.08.2025
+  source: כאן 11 — תאגיד השידור הישראלי
+  title: יוניקורנז | פרק 2 - ארץ ההייטק המובטחת | כאן 11 - תאגיד השידור הישראלי
+  url: https://www.youtube.com/watch?v=fKnv4D6k0Fs
+  image: /images/media-docs-2.jpg

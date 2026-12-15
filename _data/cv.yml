@@ -1,0 +1,113 @@
+pdf: /Maggor_CV_June2026.pdf
+pdf_button: Download Full CV (PDF)
+left:
+- title: Education
+  items:
+  - years: '2010'
+    title: BA, summa cum laude — Sociology & Anthropology
+    subtitle: The Hebrew University of Jerusalem
+  - years: '2013'
+    title: MA, summa cum laude — Sociology & Anthropology
+    subtitle: 'The Hebrew University of Jerusalem · Advisors: Prof. Michael Shalev & Prof. Michal Frenkel'
+  - years: '2015'
+    title: M.Phil — Sociology
+    subtitle: New York University
+  - years: '2020'
+    title: Ph.D — Sociology
+    subtitle: 'New York University · Advisor: Prof. Vivek Chibber'
+- title: Academic Positions
+  items:
+  - years: 2023 –
+    title: Lecturer
+    subtitle: Dept. of Sociology & Anthropology, Ben-Gurion University of the Negev
+  - years: 2024–25
+    title: Visiting Researcher
+    subtitle: Institute for Future Studies (IFFS), Stockholm, Sweden
+- title: Postdoctoral Fellowships
+  items:
+  - years: 2021–2023
+    title: Martin Buber Society of Fellows
+    subtitle: Hebrew University of Jerusalem
+  - years: 2020–2021
+    title: Postdoctoral Fellow — Edmond J. Safra Center for Ethics
+    subtitle: Tel-Aviv University
+- title: Selected Awards & Honors
+  items:
+  - years: '2024'
+    title: Gender Equity Teaching Award
+    subtitle: Ben-Gurion University
+  - years: '2021'
+    title: Ben Halpern Award for Best Ph.D. Dissertation
+    subtitle: Association for Israel Studies (AIS)
+  - years: '2020'
+    title: Louis Guttman Best Paper Award, First Place
+    subtitle: Israeli Sociology Society (ISS)
+  - years: 2019–20
+    title: Early Career Workshop Award
+    subtitle: Society for the Advancement of Socio-Economics (SASE)
+  - years: 2018–19
+    title: GSAS Dean's Dissertation Fellowship
+    subtitle: New York University
+  - years: 2016–18
+    title: Israel Institute Doctoral Fellowship
+    subtitle: ''
+  - years: '2012'
+    title: Rector's Prize of Excellence in Master's Studies
+    subtitle: Hebrew University
+right:
+- title: Research Grants
+  items:
+  - years: 2025–2028
+    title: ISF Grant No. 1230/25 — "Inclusive Innovation? The Political Economy of Digital Health Initiatives"
+    subtitle: 186,716 USD
+- title: Selected Publications
+  items:
+  - years: '2026'
+    title: 'Growing up but Staying Home: Patient Equity Investors and Firm Scale-Up'
+    subtitle: Research Policy 55(2) · IF 8.0, Q1
+  - years: '2025'
+    title: 'Regulating via Conditionality: The Instruments of the New Industrial Policy'
+    subtitle: Regulation & Governance · IF 3.8, Q1, rank 5/444 in Law
+  - years: '2025'
+    title: 'Putting Wage Growth Back on the Table: Labour Incorporation, Political Exchange and Wage Boosting Policies'
+    subtitle: Competition & Change 29(3–4) · IF 3.4, Q1
+  - years: '2024'
+    title: 'Balancing the Scales: Labour Incorporation and the Politics of Growth Model Transformation'
+    subtitle: New Political Economy 29(1) · IF 4.6, Q1
+  - years: '2022'
+    title: The Metropolitanization of Israel's Settlement Policy
+    subtitle: Political Geography 92 · IF 3.66, Q1
+  - years: '2021'
+    title: 'The Politics of Innovation Policy: Building Israel''s ''Neo-developmental'' State'
+    subtitle: Politics & Society 49(4) · IF 3.09, Q1 · 70 GS citations
+  - years: '2018'
+    title: 'Sources of State Discipline: Lessons from Israel''s Developmental State, 1948–1973'
+    subtitle: Socio-Economic Review 19(2) · IF 3.33, Q1 · 25 GS citations
+- title: Research in Progress
+  items:
+  - years: —
+    title: The Return of Industrial Policy and the No-longer Hidden Developmental State in the US
+    subtitle: Politics & Society, Online First
+  - years: —
+    title: The Political Economy of the 'Return' of Industrial Policy in the US and the EU
+    subtitle: In preparation
+  - years: —
+    title: 'The Politics of Digital Health Innovation Policy: Israel and Sweden Compared'
+    subtitle: In preparation
+  - years: —
+    title: 'Innovation Nations: The Political Economy of Entrepreneurial States'
+    subtitle: Book manuscript, in preparation
+- title: Professional Activities
+  items:
+  - years: 2017 –
+    title: Co-founder & Organizer, Political Economy of Neoliberalism (PEN) Workshop
+    subtitle: ''
+  - years: 2023 –
+    title: Head of Departmental Ethics Committee, BGU
+    subtitle: ''
+  - years: 2022–23
+    title: Member, Research Group on 'Solidarity in Healthcare', Van Leer Institute
+    subtitle: ''
+  - years: 2019–20
+    title: Member, Research Group on 'Neoliberalism in Israel', Van Leer Institute
+    subtitle: ''

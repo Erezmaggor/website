@@ -1,0 +1,5 @@
+{%- if include.url contains 'mailto:' -%}{% include icon-mail.svg %}
+{%- elsif include.url contains 'twitter.com' or include.url contains 'x.com' -%}{% include icon-x.svg %}
+{%- elsif include.url contains 'linkedin' -%}{% include icon-linkedin.svg %}
+{%- elsif include.url contains 'researchgate' -%}{% include icon-rg.svg %}
+{%- else -%}{% include icon-globe.svg %}{%- endif -%}

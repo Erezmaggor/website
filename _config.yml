@@ -1,0 +1,7 @@
+# Jekyll settings for GitHub Pages. You normally don't need to change this file.
+title: Erez Maggor
+markdown: kramdown
+exclude:
+  - README.md
+  - EDITING-GUIDE.md
+  - .pages.yml

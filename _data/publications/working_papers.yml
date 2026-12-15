@@ -1,0 +1,23 @@
+label: Working Papers & Policy Reports
+items:
+- title: 'Towards Successful Industrial Policy on AI in Healthcare: Establishing the Conditions for Future Public Benefit'
+  url: https://aipolicylab.se/wp-content/uploads/2025/03/towards-successful-industrial-policy-on-ai-in-healthcare-1.pdf
+  date: March 2025
+  venue: AI Policy Lab
+  authors: With Jason Tucker — Umeå University
+  pdf: /pdfs/AI_Healthcare_Industrial_Policy.pdf
+  image: /images/towards-successful-industrial-policy-on.jpg
+- title: The Political Economy of Conditionality and the New Industrial Policy
+  url: https://www.econstor.eu/handle/10419/305292
+  date: October 2024
+  venue: EconStor
+  authors: With Fabio Bulfone — Leiden University; Timur Ergen — University of Bremen
+  pdf: /pdfs/Political_Economy_Conditionality.pdf
+  image: /images/regulating-via-conditionality-the-instru.jpg
+- title: מה יכולה ישראל ללמוד מהנעשה בעולם בתחום המדיניות התעשייתית החדשה?
+  url: https://www.arlozforum.org/post/10043
+  date: 16 במרץ 2025
+  venue: פורום ארלוזורוב
+  authors: ד"ר ארז מגור
+  pdf: /pdfs/Israel_Industrial_Policy_Lessons.pdf
+  image: /images/publication-2-3.jpg
