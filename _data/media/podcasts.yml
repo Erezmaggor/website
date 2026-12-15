@@ -1,47 +1,58 @@
 label: Podcasts
 items:
-- date: 12.02.2026
-  source: עוגן לעתיד
-  title: השבוע בסדרה "איך עושים? בקטנה…" | איך עושים סטארטאפ ניישן? | זה באוויר מבית "עוגן לעתיד"
-  url: https://www.youtube.com/watch?v=ZS7LkydSzD4
-  image: /images/media-podcasts-1.jpg
-- date: 31.03.2025
-  source: קריאת השכמה
-  title: המדיניות שאין לומר את שמה (עם ארז מגור) | פרק 715 | קריאת השכמה
-  url: https://soundcloud.com/wakeup_call/e6be455a-b2f3-4aaf-9423-630da5d39ef5
-  image: /images/media-podcasts-2.jpg
-- date: 28.08.2024
-  source: הצוללת
-  title: הסיפור שלא הכרתם על ההייטק הישראלי - פרק 327 | הצוללת
-  url: https://open.spotify.com/episode/2XsUc0e1SVZxhYpbEwGQ7U
-  image: /images/media-press-2.jpg
-- date: 09.02.2024
-  source: קריאת השכמה
-  title: מדע המדינה (עם ארז מגור) | פרק 602 | קריאת השכמה
-  url: https://open.spotify.com/episode/1PHLrDqLvcPxyU4sRiSnBm
-  image: /images/media-podcasts-4.jpg
-- date: 07.07.2023
-  source: קריאת השכמה
-  title: צמיחת השכמה | פרק 546 | קריאת השכמה
-  url: https://soundcloud.com/wakeup_call/546a
-  image: /images/media-podcasts-5.jpg
-- date: 15.12.2022
-  source: המרקרים
-  title: 'סוד ההצלחה של ההיי-טק הישראלי והכלכלה האמריקאית: היד הנעלמה של הממשלה | המרקרים'
-  url: https://www.themarker.com/podcasts/2022-12-15/ty-article-podcast/.premium/00000185-1613-d881-afc5-f7f77e390000
-  image: /images/media-podcasts-6.jpg
-- date: 25.11.2022
-  source: עוד פודקאסט לסטארטאפים
-  title: היסטוריית הפוליטיקה של ההייטק הישראלי - ד"ר ארז מגור - פרק 166 | עוד פודקאסט לסטארטאפים
-  url: https://www.youtube.com/watch?v=y-osyuCsciw
-  image: /images/media-podcasts-7.jpg
-- date: 23.06.2022
-  source: קריאת השכמה
-  title: כלכלת ההתנחלויות | פרק 419 | קריאת השכמה
-  url: https://soundcloud.com/wakeup_call/419a
-  image: /images/media-podcasts-8.jpg
-- date: 29.01.2021
-  source: ברדיו עם קלצ'קין
-  title: אפגב87 - ארז מגור | ברדיו עם קלצ'קין
-  url: https://open.spotify.com/episode/3QqfnR3v8pUQbjBrivZRCk
-  image: /images/media-podcasts-9.jpg
+  - date: 25.01.26
+    source: " כל הקלפים על השולחן עם משה רדמן"
+    title: Capitalism and High-Tech are not what you thought | Dr. Erez Maggor
+    url: https://www.youtube.com/watch?v=AHeIj7bxhfk&t=847s
+    image: /images/hqdefault.avif
+  - date: 12.02.2026
+    source: עוגן לעתיד
+    title: >-
+      השבוע בסדרה "איך עושים? בקטנה…" | איך עושים סטארטאפ ניישן? | זה באוויר
+      מבית "עוגן לעתיד"
+    url: https://www.youtube.com/watch?v=ZS7LkydSzD4
+    image: /images/media-podcasts-1.jpg
+  - date: 31.03.2025
+    source: קריאת השכמה
+    title: המדיניות שאין לומר את שמה (עם ארז מגור) | פרק 715 | קריאת השכמה
+    url: https://soundcloud.com/wakeup_call/e6be455a-b2f3-4aaf-9423-630da5d39ef5
+    image: /images/media-podcasts-2.jpg
+  - date: 28.08.2024
+    source: הצוללת
+    title: הסיפור שלא הכרתם על ההייטק הישראלי - פרק 327 | הצוללת
+    url: https://open.spotify.com/episode/2XsUc0e1SVZxhYpbEwGQ7U
+    image: /images/media-press-2.jpg
+  - date: 09.02.2024
+    source: קריאת השכמה
+    title: מדע המדינה (עם ארז מגור) | פרק 602 | קריאת השכמה
+    url: https://open.spotify.com/episode/1PHLrDqLvcPxyU4sRiSnBm
+    image: /images/media-podcasts-4.jpg
+  - date: 07.07.2023
+    source: קריאת השכמה
+    title: צמיחת השכמה | פרק 546 | קריאת השכמה
+    url: https://soundcloud.com/wakeup_call/546a
+    image: /images/media-podcasts-5.jpg
+  - date: 15.12.2022
+    source: המרקרים
+    title: >-
+      סוד ההצלחה של ההיי-טק הישראלי והכלכלה האמריקאית: היד הנעלמה של הממשלה |
+      המרקרים
+    url: https://www.themarker.com/podcasts/2022-12-15/ty-article-podcast/.premium/00000185-1613-d881-afc5-f7f77e390000
+    image: /images/media-podcasts-6.jpg
+  - date: 25.11.2022
+    source: עוד פודקאסט לסטארטאפים
+    title: >-
+      היסטוריית הפוליטיקה של ההייטק הישראלי - ד"ר ארז מגור - פרק 166 | עוד
+      פודקאסט לסטארטאפים
+    url: https://www.youtube.com/watch?v=y-osyuCsciw
+    image: /images/media-podcasts-7.jpg
+  - date: 23.06.2022
+    source: קריאת השכמה
+    title: כלכלת ההתנחלויות | פרק 419 | קריאת השכמה
+    url: https://soundcloud.com/wakeup_call/419a
+    image: /images/media-podcasts-8.jpg
+  - date: 29.01.2021
+    source: ברדיו עם קלצ'קין
+    title: אפגב87 - ארז מגור | ברדיו עם קלצ'קין
+    url: https://open.spotify.com/episode/3QqfnR3v8pUQbjBrivZRCk
+    image: /images/media-podcasts-9.jpg
