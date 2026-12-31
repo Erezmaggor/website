@@ -35,8 +35,11 @@ left:
         subtitle: Tel-Aviv University
   - title: Selected Awards & Honors
     items:
+      - years: "2026"
+        title: The Rector's Excellence in Teaching Award
+        subtitle: Ben-Gurion University
       - years: "2024"
-        title: Gender Equity Teaching Award
+        title: Gender Equity Teaching Award (BGU)
         subtitle: Ben-Gurion University
       - years: "2021"
         title: Ben Halpern Award for Best Ph.D. Dissertation
@@ -98,26 +101,6 @@ right:
           Sources of State Discipline: Lessons from Israel's Developmental
           State, 1948–1973
         subtitle: Socio-Economic Review 19(2) · IF 3.33, Q1 · 25 GS citations
-  - title: Research in Progress
-    items:
-      - years: —
-        title: >-
-          The Return of Industrial Policy and the No-longer Hidden Developmental
-          State in the US
-        subtitle: Politics & Society, Online First
-      - years: —
-        title: >-
-          The Political Economy of the 'Return' of Industrial Policy in the US
-          and the EU
-        subtitle: In preparation
-      - years: —
-        title: >-
-          The Politics of Digital Health Innovation Policy: Israel and Sweden
-          Compared
-        subtitle: In preparation
-      - years: —
-        title: "Innovation Nations: The Political Economy of Entrepreneurial States"
-        subtitle: Book manuscript, in preparation
   - title: Professional Activities
     items:
       - years: 2017 –
